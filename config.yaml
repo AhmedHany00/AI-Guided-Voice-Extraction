@@ -1,0 +1,26 @@
+data:
+  root: "D:\\University\\3rd Year\\GP\\GP_TSE\\Data\\VoxCeleb2\\wav\\dev\\"
+  index_path: "dataset_index.csv"
+  manifest_dir: "."
+  sample_rate: 16000
+  duration: 2.0          # reduced from 3s to 2s
+  n_fft: 512
+  hop_length: 160
+  n_mels: 80
+
+training:
+  batch_size: 4
+  num_workers: 0
+  epochs: 3              # reduced for quick test
+  learning_rate: 0.001
+  checkpoint_dir: "checkpoints"
+  max_speakers: 50       # limit speakers for fast training
+
+model:
+  embed_dim: 128          # reduced from 256
+  lstm_hidden: 256        # reduced from 512
+  mask_act: "sigmoid"
+
+identification:
+  max_prototypes_per_speaker: 5
+  prototype_file: "prototypes.pt"

@@ -1,0 +1,36 @@
+# .gitignore for GP_TSE project
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Data files (too large for GitHub)
+Data/
+processed_dataset/
+checkpoints/
+training/
+evaluation/
+sanity_output/
+reports/
+
+# Large CSV/dataset files
+*.csv
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Presentations and reports
+*.pptx
+*.docx
+*.md
+!README.md
+!presentation_content.md
